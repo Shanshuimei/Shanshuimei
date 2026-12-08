@@ -43,8 +43,6 @@ Saturday                 46 commits          ██░░░░░░░░░�
 Sunday                   45 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.53 % 
 ```
 
-```
-
 **I Mostly Code in TypeScript** 
 
 ```text
