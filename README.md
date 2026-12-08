@@ -5,17 +5,17 @@
 </p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-719%20hrs%2058%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-743%20hrs%2056%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-55%20hrs%2050%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-67%20hrs%2045%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-4-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 106.7 kB Used in GitHub's Storage 
+> 📦 106.9 kB Used in GitHub's Storage 
  > 
-> 🏆 246 Contributions in the Year 2026
+> 🏆 248 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -26,44 +26,44 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                54 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.88 % 
-🌆 Daytime                144 commits         █████░░░░░░░░░░░░░░░░░░░░   21.02 % 
-🌃 Evening                340 commits         ████████████░░░░░░░░░░░░░   49.64 % 
-🌙 Night                  147 commits         █████░░░░░░░░░░░░░░░░░░░░   21.46 % 
+🌞 Morning                54 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.86 % 
+🌆 Daytime                146 commits         █████░░░░░░░░░░░░░░░░░░░░   21.25 % 
+🌃 Evening                340 commits         ████████████░░░░░░░░░░░░░   49.49 % 
+🌙 Night                  147 commits         █████░░░░░░░░░░░░░░░░░░░░   21.40 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   99 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.45 % 
-Tuesday                  251 commits         █████████░░░░░░░░░░░░░░░░   36.64 % 
-Wednesday                106 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.47 % 
-Thursday                 85 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.41 % 
-Friday                   54 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.88 % 
-Saturday                 46 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.72 % 
-Sunday                   44 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.42 % 
+Monday                   99 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.41 % 
+Tuesday                  252 commits         █████████░░░░░░░░░░░░░░░░   36.68 % 
+Wednesday                106 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.43 % 
+Thursday                 85 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.37 % 
+Friday                   54 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.86 % 
+Saturday                 46 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.70 % 
+Sunday                   45 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.55 % 
 ```
 
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 11 mins (82.02%)
+⏱ AI Coding Time: 5 mins (7.15%)
 
-✍️ 1,229 lines written by AI, 366 lines written by hand (77.05% AI-written)
+✍️ 0 lines written by AI, 157 lines written by hand (0.0% AI-written)
 
-🔤 2,538,932 Input Tokens, 302,607 Output Tokens
+🔤 95,277 Input Tokens, 5,290 Output Tokens
 
-💵 $1.82 Estimated AI Cost This Week
+💵 $0.42 Estimated AI Cost This Week
 
-🧠 9 AI Sessions, 120 AI Prompts
+🧠 2 AI Sessions, 6 AI Prompts
 
-GPT                      1,307 lines         █████████████████████████   100.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 77.05% of written lines came from AI
-📝 Concise Prompter — average 347 characters per prompt
-🔁 Iterative Prompter — average 13 prompts per session
-🚀 High AI Trust — 23.03% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 33 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -79,5 +79,5 @@ C++                      1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 31/10/2026 21:47:50 UTC
+ Last Updated on 08/12/2026 06:19:13 UTC
 <!--END_SECTION:waka-->
